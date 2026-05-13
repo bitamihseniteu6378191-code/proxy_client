@@ -1,0 +1,3 @@
+server_url      = "ws://45.92.1.111:8080"
+auth            = "secret"
+reconnect_delay = 5
